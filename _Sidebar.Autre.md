@@ -1,1 +1,0 @@
-Nouvelle Sidebar ? Je sais pas trop à quoi ça sert mais ok tier
